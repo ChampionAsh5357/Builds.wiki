@@ -2,7 +2,7 @@ The repository supports two types of builds: releases and snapshots. Releases ar
 
 The repository can be accessed using:
 ```
-http://github.com/ChampionAsh5357/Builds/raw/main
+https://maven.ashwork.net
 ```
 From there, you can either append `releases` or `snapshots` to get the current distribution type. The jar can then be obtained like any other maven repository.
 
@@ -11,7 +11,7 @@ From there, you can either append `releases` or `snapshots` to get the current d
 repositories {
     maven {
         name = 'AshMaven'
-        url = 'http://github.com/ChampionAsh5357/Builds/raw/main/<dist_type>'
+        url = 'https://maven.ashwork.net/<dist_type>'
     }
 }
 ```
@@ -21,7 +21,7 @@ repositories {
 <repositories>
     <repository>
         <name>AshMaven</name>
-        <url>http://github.com/ChampionAsh5357/Builds/raw/main/<dist_type></url>
+        <url>https://maven.ashwork.net/<dist_type></url>
     </repository>
 </repositories>
 ```
