@@ -10,7 +10,7 @@ From there, you can either append `releases` or `snapshots` to get the current d
 ```gradle
 repositories {
     maven {
-        name = 'AshMaven'
+        name = 'Ashwork'
         url = 'https://maven.ashwork.net/<dist_type>'
     }
 }
@@ -20,7 +20,7 @@ repositories {
 ```xml
 <repositories>
     <repository>
-        <name>AshMaven</name>
+        <name>Ashwork</name>
         <url>https://maven.ashwork.net/<dist_type></url>
     </repository>
 </repositories>
