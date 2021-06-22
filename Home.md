@@ -7,8 +7,8 @@ https://maven.ashwork.net
 ```gradle
 repositories {
     maven {
-        name = 'Ashwork'
-        url = 'https://maven.ashwork.net/'
+        name 'Ashwork'
+        url 'https://maven.ashwork.net/'
     }
 }
 ```
