@@ -8,7 +8,7 @@ https://maven.ashwork.net
 repositories {
     maven {
         name 'Ashwork'
-        url 'https://maven.ashwork.net/'
+        url 'https://maven.ashwork.net'
     }
 }
 ```
@@ -18,7 +18,7 @@ repositories {
 <repositories>
     <repository>
         <name>Ashwork</name>
-        <url>https://maven.ashwork.net/</url>
+        <url>https://maven.ashwork.net</url>
     </repository>
 </repositories>
 ```
